@@ -66,14 +66,14 @@ const luca = {
 ## `03` &nbsp;/&nbsp; Selected projects
 
 <div align="center">
-<a href="https://github.com/Lucasaboredo/Satellite_Tracker"><img src="./assets/projects/satellite-tracker.svg" width="49%" alt="Orbita — Satellite Tracker" /></a>
-<a href="https://github.com/Lucasaboredo/autonomous-academic-agent"><img src="./assets/projects/academic-agent.svg" width="49%" alt="Jarvis Academic Agent" /></a>
-<a href="https://github.com/Lucasaboredo/TP4_AgroPulse"><img src="./assets/projects/agropulse.svg" width="49%" alt="AgroPulse" /></a>
-<a href="https://github.com/Lucasaboredo/NetworkDiagnosticsSuite"><img src="./assets/projects/network-diagnostics.svg" width="49%" alt="Network Diagnostics Suite" /></a>
-<a href="https://github.com/Lucasaboredo/Sistema_bancarios_Kafka"><img src="./assets/projects/kafka-banking.svg" width="49%" alt="Kafka Banking Events" /></a>
-<a href="https://github.com/platanus-hack/platanus-hack-26-ar-team-24"><img src="./assets/projects/know-a-human.svg" width="49%" alt="Know A Human" /></a>
-<a href="https://github.com/DelValleMateo/ANDROID-TTS-STT-"><img src="./assets/projects/ptah-voice.svg" width="49%" alt="PTAH — Voice AI" /></a>
-<a href="https://github.com/Lucasaboredo/Web-Sentinel"><img src="./assets/projects/web-sentinel.svg" width="49%" alt="Web Sentinel & SentinelFIM" /></a>
+<a href="https://github.com/Lucasaboredo/Satellite_Tracker"><img src="./assets/projects/satellite-tracker.svg" width="100%" alt="Orbita — real-time satellite tracking" /></a>
+<a href="https://github.com/Lucasaboredo/autonomous-academic-agent"><img src="./assets/projects/academic-agent.svg" width="100%" alt="Jarvis — AI academic agent" /></a>
+<a href="https://github.com/Lucasaboredo/TP4_AgroPulse"><img src="./assets/projects/agropulse.svg" width="100%" alt="AgroPulse — irrigation control" /></a>
+<a href="https://github.com/Lucasaboredo/NetworkDiagnosticsSuite"><img src="./assets/projects/network-diagnostics.svg" width="100%" alt="Network Diagnostics Suite" /></a>
+<a href="https://github.com/Lucasaboredo/Sistema_bancarios_Kafka"><img src="./assets/projects/kafka-banking.svg" width="100%" alt="Banking Events — Kafka" /></a>
+<a href="https://github.com/platanus-hack/platanus-hack-26-ar-team-24"><img src="./assets/projects/know-a-human.svg" width="100%" alt="Know A Human — Platanus Hack" /></a>
+<a href="https://github.com/DelValleMateo/ANDROID-TTS-STT-"><img src="./assets/projects/ptah-voice.svg" width="100%" alt="PTAH — Android voice assistant" /></a>
+<a href="https://github.com/Lucasaboredo/Web-Sentinel"><img src="./assets/projects/web-sentinel.svg" width="100%" alt="Web Sentinel — security scanner" /></a>
 </div>
 
 <p align="center"><sub><b>LIVE ON THE WEB</b> &nbsp;·&nbsp; sites I designed, built and deployed</sub></p>
@@ -91,7 +91,9 @@ const luca = {
 ## `04` &nbsp;/&nbsp; Beyond the code
 
 <div align="center">
-<img src="./assets/milestones.svg" width="100%" alt="Milestones: 1st place in Innovation at Rally Latinoamericano de Innovación 2026 with ENJAMBRE (UTN FRCU, 8th nationwide); Platanus Hack 2026 with Know A Human (Team 24); TRAMA Bootcamp 2026 with Electrolive." />
+<img src="./assets/milestone-1.svg" width="100%" alt="2026 — Rally Latinoamericano de Innovación: 1st place in Innovation with ENJAMBRE, coordinated drones for post-disaster response (UTN FRCU, 8th nationwide)" />
+<img src="./assets/milestone-2.svg" width="100%" alt="2026 — Platanus Hack: Know A Human, AI-powered human matching, 36-hour hackathon in Buenos Aires" />
+<img src="./assets/milestone-3.svg" width="100%" alt="2026 — TRAMA Bootcamp: Electrolive, energy monitoring for dairy farms" />
 </div>
 
 ## `05` &nbsp;/&nbsp; GitHub dashboard
