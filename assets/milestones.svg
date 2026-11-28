@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="t">
+<title id="t">Milestones: 1st place in Innovation at Rally Latinoamericano de Innovación 2026 (ENJAMBRE, UTN FRCU, 8th nationwide); Platanus Hack 2026 (Know A Human, Team 24); TRAMA Bootcamp 2026 (Electrolive).</title>
+<rect width="1000" height="250" rx="20" fill="#101826"/>
+<rect x=".75" y=".75" width="998.5" height="248.5" rx="19.5" fill="none" stroke="#243049" stroke-width="1.5"/>
+<g>
+  <rect x="24" y="24" width="306" height="202" rx="14" fill="#1a1a24" stroke="#7a5d17" stroke-width="1.5"/>
+  <rect x="24" y="24" width="4" height="202" rx="2" fill="#fbbf24"/>
+  <text x="48" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#fbbf24" letter-spacing="1.5">1ST PLACE · INNOVATION</text>
+  <g transform="translate(286 46)">
+           <circle r="18" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-opacity=".7"/>
+           <path d="M-7 -6h14v4a7 7 0 0 1-14 0z" fill="#fbbf24"/><rect x="-2" y="5" width="4" height="4" fill="#fbbf24"/>
+           <rect x="-6" y="9" width="12" height="3" rx="1" fill="#fbbf24"/>
+           <path d="M-7 -5h-4a4 4 0 0 0 4 6M7 -5h4a4 4 0 0 1-4 6" fill="none" stroke="#fbbf24" stroke-width="1.8"/>
+         </g>
+  <text x="48" y="92" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">Rally Latinoamericano</text>
+  <text x="48" y="116" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">de Innovación 2026</text>
+  <path d="M48 134H306" stroke="#243049"/>
+  <text font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">
+    <tspan x="48" y="160">ENJAMBRE: coordinated drones</tspan><tspan x="48" y="181">for post-disaster response.</tspan>
+  </text>
+  <text x="48" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748b">UTN FRCU · 8th nationwide</text>
+</g>
+<g>
+  <rect x="345" y="24" width="306" height="202" rx="14" fill="#0f1623" stroke="#243049" stroke-width="1.5"/>
+  <rect x="345" y="24" width="4" height="202" rx="2" fill="#22d3ee"/>
+  <text x="369" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#22d3ee" letter-spacing="1.5">HACKATHON · 36H</text>
+  
+  <text x="369" y="92" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">Platanus Hack 2026</text>
+  <text x="369" y="116" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">Buenos Aires</text>
+  <path d="M369 134H627" stroke="#243049"/>
+  <text font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">
+    <tspan x="369" y="160">Know A Human — AI-powered</tspan><tspan x="369" y="181">human matching.</tspan>
+  </text>
+  <text x="369" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748b">Team 24</text>
+</g>
+<g>
+  <rect x="666" y="24" width="306" height="202" rx="14" fill="#0f1623" stroke="#243049" stroke-width="1.5"/>
+  <rect x="666" y="24" width="4" height="202" rx="2" fill="#a78bfa"/>
+  <text x="690" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#a78bfa" letter-spacing="1.5">BOOTCAMP</text>
+  
+  <text x="690" y="92" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">TRAMA Bootcamp 2026</text>
+  <text x="690" y="116" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">Energy &amp; agro</text>
+  <path d="M690 134H948" stroke="#243049"/>
+  <text font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">
+    <tspan x="690" y="160">Electrolive — energy monitoring</tspan><tspan x="690" y="181">concept for dairy farms.</tspan>
+  </text>
+  <text x="690" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748b"></text>
+</g>
+</svg>

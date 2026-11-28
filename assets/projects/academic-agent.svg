@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210" role="img" aria-labelledby="t">
+<title id="t">Jarvis Academic Agent: Autonomous assistant that turns natural language into tasks, exams and reminders via Telegram and Notion.</title>
+<defs>
+  <linearGradient id="a" x1="0" x2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+  <radialGradient id="h" cx="1" cy="0" r="1"><stop stop-color="#a78bfa" stop-opacity=".16"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="480" height="210" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="480" height="210" fill="#101826"/>
+  <rect width="480" height="210" fill="url(#h)"/>
+  <rect width="480" height="3" fill="url(#a)"/>
+  <text x="28" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a78bfa" letter-spacing="1.6">02 — AI AGENT · AUTOMATION</text>
+  <text x="452" y="42" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#64748b" text-anchor="end">↗</text>
+  <text x="28" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#f1f5f9">Jarvis Academic Agent</text>
+  <text font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#94a3b8">
+    <tspan x="28" y="112">Autonomous assistant that turns natural language into</tspan><tspan x="28" y="134">tasks, exams and reminders via Telegram and Notion.</tspan>
+  </text>
+  <rect x="28" y="160" width="96" height="24" rx="12" fill="#151f33" stroke="#243049"/><text x="76" y="176.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1" text-anchor="middle">TypeScript</text><rect x="132" y="160" width="52" height="24" rx="12" fill="#151f33" stroke="#243049"/><text x="158" y="176.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1" text-anchor="middle">Groq</text><rect x="192" y="160" width="66" height="24" rx="12" fill="#151f33" stroke="#243049"/><text x="225" y="176.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1" text-anchor="middle">Prisma</text><rect x="266" y="160" width="96" height="24" rx="12" fill="#151f33" stroke="#243049"/><text x="314" y="176.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1" text-anchor="middle">PostgreSQL</text>
+  <rect x=".75" y=".75" width="478.5" height="208.5" rx="15.5" fill="none" stroke="#243049" stroke-width="1.5"/>
+</g>
+</svg>

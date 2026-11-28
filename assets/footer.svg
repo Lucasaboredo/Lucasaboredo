@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-labelledby="t">
+  <title id="t">Always learning. Always building.</title>
+  <style>
+    .w1 { animation: drift 9s ease-in-out infinite alternate; }
+    .w2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform: translateX(0) } to { transform: translateX(-120px) } }
+    .sans { font-family: "Segoe UI", Ubuntu, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <clipPath id="c"><rect width="1000" height="150" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="150" fill="#101826"/>
+    <path class="w2" d="M0 96 C120 70 240 122 360 96 S600 70 720 96 S960 122 1120 96 V150 H0Z" fill="#7c3aed" fill-opacity=".28"/>
+    <path class="w1" d="M0 112 C140 92 260 132 400 112 S660 92 800 112 S1000 132 1120 112 V150 H0Z" fill="url(#g)" fill-opacity=".55"/>
+    <text class="mono" x="500" y="38" font-size="12" fill="#64748b" text-anchor="middle" letter-spacing="4">DESIGN · ENGINEERING · IMPACT</text>
+    <text class="sans" x="500" y="72" font-size="24" font-weight="700" fill="#f1f5f9" text-anchor="middle">Always learning. Always building.</text>
+  </g>
+</svg>

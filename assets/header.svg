@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+  <title id="t">Luca Saboredo — Full Stack Developer</title>
+  <desc id="d">Animated terminal banner: Luca Saboredo, Full Stack Developer building web, mobile and AI products from Entre Ríos, Argentina, with a satellite orbiting a planet.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; }
+    .sans { font-family: "Segoe UI", Ubuntu, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .in { opacity: 0; animation: in .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    .d1 { animation-delay: .15s } .d2 { animation-delay: .45s } .d3 { animation-delay: .75s }
+    .d4 { animation-delay: 1.05s } .d5 { animation-delay: 1.35s }
+    @keyframes in { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .pulse { transform-origin: 51px 283px; animation: pulse 2s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .7 } 100% { transform: scale(3.2); opacity: 0 } }
+    .tw { animation: tw 3s ease-in-out infinite; }
+    .tw2 { animation-delay: 1s } .tw3 { animation-delay: 2s }
+    @keyframes tw { 0%,100% { opacity: .25 } 50% { opacity: 1 } }
+    .spin { transform-origin: 790px 178px; animation: spin 60s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg) } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1220"/><stop offset=".6" stop-color="#101826"/><stop offset="1" stop-color="#170f2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="planet" cx=".35" cy=".3" r=".8">
+      <stop stop-color="#38bdf8"/><stop offset=".45" stop-color="#4f46e5"/><stop offset="1" stop-color="#1e1b4b"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#7c3aed" stop-opacity=".35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo2">
+      <stop stop-color="#22d3ee" stop-opacity=".18"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8b9ab5" stroke-opacity=".06"/>
+    </pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="338" rx="20"/></clipPath>
+    <clipPath id="planetClip"><circle cx="790" cy="178" r="64"/></clipPath>
+    <path id="orbit" d="M640 178a150 46 0 1 1 300 0a150 46 0 1 1 -300 0"/>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="340" fill="url(#bg)"/>
+    <rect width="1000" height="340" fill="url(#grid)"/>
+    <ellipse cx="800" cy="180" rx="300" ry="230" fill="url(#halo)"/>
+    <ellipse cx="120" cy="330" rx="320" ry="160" fill="url(#halo2)"/>
+
+    <!-- stars -->
+    <g fill="#e2e8f0">
+      <circle class="tw" cx="560" cy="80" r="1.4"/><circle class="tw tw2" cx="640" cy="290" r="1.2"/>
+      <circle class="tw tw3" cx="930" cy="80" r="1.6"/><circle class="tw" cx="965" cy="270" r="1.1"/>
+      <circle class="tw tw2" cx="700" cy="70" r="1"/><circle class="tw tw3" cx="880" cy="305" r="1.3"/>
+      <circle class="tw tw2" cx="600" cy="200" r="1"/><circle class="tw" cx="985" cy="170" r="1"/>
+    </g>
+
+    <!-- window chrome -->
+    <rect width="1000" height="46" fill="#0a0f1b" fill-opacity=".85"/>
+    <path d="M0 46H1000" stroke="#22304a"/>
+    <circle cx="26" cy="23" r="6" fill="#fb7185"/><circle cx="46" cy="23" r="6" fill="#fbbf24"/><circle cx="66" cy="23" r="6" fill="#34d399"/>
+    <text class="mono" x="92" y="28" font-size="13" fill="#7f8ea8" letter-spacing=".6">luca@github:~/profile</text>
+    <text class="mono" x="972" y="28" font-size="12" fill="#5f6f8c" text-anchor="end" letter-spacing="1.4">UADER · ARG</text>
+
+    <!-- copy -->
+    <g class="in d1"><text class="mono" x="48" y="96" font-size="16" fill="#22d3ee">❯ whoami<tspan class="cursor" fill="#22d3ee"> ▍</tspan></text></g>
+    <g class="in d2"><text class="sans" x="46" y="160" font-size="58" font-weight="800" fill="#f8fafc" letter-spacing="-1.5">Luca Saboredo</text></g>
+    <g class="in d3"><text class="sans" x="48" y="200" font-size="25" font-weight="700" fill="url(#accent)">Full Stack Developer</text></g>
+    <g class="in d4"><text class="mono" x="48" y="236" font-size="15" fill="#94a3b8">web <tspan fill="#475569">/</tspan> mobile <tspan fill="#475569">/</tspan> ai agents <tspan fill="#475569">/</tspan> real-time systems</text></g>
+    <g class="in d5">
+      <rect x="38" y="266" width="318" height="34" rx="17" fill="#0f172a" stroke="#1f2b44"/>
+      <circle class="pulse" cx="51" cy="283" r="4.5" fill="#34d399"/>
+      <circle cx="51" cy="283" r="4.5" fill="#34d399"/>
+      <text class="mono" x="66" y="288" font-size="12.5" fill="#a5b4c9" letter-spacing="1.2">ENTRE RÍOS, AR · ALWAYS BUILDING</text>
+    </g>
+
+    <!-- planet + orbit -->
+    <g class="spin" opacity=".5">
+      <circle cx="790" cy="178" r="112" fill="none" stroke="#7c83b5" stroke-opacity=".35" stroke-dasharray="2 9"/>
+    </g>
+    <g transform="rotate(-16 790 178)">
+      <path d="M640 178a150 46 0 0 1 300 0" fill="none" stroke="#22d3ee" stroke-opacity=".35" stroke-width="1.5"/>
+    </g>
+    <circle cx="790" cy="178" r="64" fill="url(#planet)"/>
+    <g clip-path="url(#planetClip)" fill="none" stroke="#c4b5fd" stroke-opacity=".22">
+      <ellipse cx="790" cy="178" rx="64" ry="18"/><ellipse cx="790" cy="178" rx="64" ry="40"/>
+      <ellipse cx="790" cy="178" rx="22" ry="64"/><ellipse cx="790" cy="178" rx="46" ry="64"/>
+      <circle cx="770" cy="156" r="70" stroke="none" fill="#0b1220" fill-opacity="0"/>
+    </g>
+    <circle cx="790" cy="178" r="64" fill="none" stroke="#a78bfa" stroke-opacity=".6"/>
+    <g transform="rotate(-16 790 178)">
+      <path d="M940 178a150 46 0 0 1 -300 0" fill="none" stroke="#22d3ee" stroke-opacity=".75" stroke-width="1.5"/>
+      <g>
+        <animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#orbit"/></animateMotion>
+        <circle r="10" fill="#22d3ee" fill-opacity=".18"/>
+        <rect x="-4" y="-4" width="8" height="8" rx="1.5" fill="#e0f2fe"/>
+        <rect x="-15" y="-2.5" width="9" height="5" fill="#22d3ee"/>
+        <rect x="6" y="-2.5" width="9" height="5" fill="#22d3ee"/>
+      </g>
+    </g>
+    <text class="mono" x="790" y="298" font-size="11" fill="#64748b" text-anchor="middle" letter-spacing="2">SGP4 · TRACKING</text>
+
+    <rect x="1" y="1" width="998" height="338" rx="20" fill="none" stroke="#2a3652" stroke-width="2"/>
+    <rect x="0" y="336" width="1000" height="4" fill="url(#accent)"/>
+  </g>
+</svg>
