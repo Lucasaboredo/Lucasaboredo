@@ -69,10 +69,10 @@
     <g class="in d3"><text class="sans" x="48" y="200" font-size="25" font-weight="700" fill="url(#accent)">Full Stack Developer</text></g>
     <g class="in d4"><text class="mono" x="48" y="236" font-size="15" fill="#94a3b8">web <tspan fill="#475569">/</tspan> mobile <tspan fill="#475569">/</tspan> ai agents <tspan fill="#475569">/</tspan> real-time systems</text></g>
     <g class="in d5">
-      <rect x="38" y="266" width="318" height="34" rx="17" fill="#0f172a" stroke="#1f2b44"/>
+      <rect x="38" y="266" width="276" height="34" rx="17" fill="#0f172a" stroke="#1f2b44"/>
       <circle class="pulse" cx="51" cy="283" r="4.5" fill="#34d399"/>
       <circle cx="51" cy="283" r="4.5" fill="#34d399"/>
-      <text class="mono" x="66" y="288" font-size="12.5" fill="#a5b4c9" letter-spacing="1.2">ENTRE RÍOS, AR · ALWAYS BUILDING</text>
+      <text class="mono" x="66" y="288" font-size="12.5" fill="#a5b4c9" letter-spacing="1.2">ARGENTINA · ALWAYS BUILDING</text>
     </g>
 
     <!-- planet + orbit -->
