@@ -7,11 +7,11 @@
 <text x="28" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#22d3ee" letter-spacing="1.6">MOST USED LANGUAGES</text>
 <text x="452" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end">public repos</text>
 <clipPath id="bar"><rect x="28" y="64" width="424" height="12" rx="6"/></clipPath>
-<g clip-path="url(#bar)"><rect x="28" y="64" width="424" height="12" fill="#1e293b"/><rect x="28.0" y="64" width="309.5" height="12" fill="#3178c6"/><rect x="337.5" y="64" width="56.2" height="12" fill="#663399"/><rect x="393.7" y="64" width="40.9" height="12" fill="#f1e05a"/><rect x="434.6" y="64" width="11.9" height="12" fill="#3572A5"/><rect x="446.5" y="64" width="3.3" height="12" fill="#e34c26"/><rect x="449.9" y="64" width="3.0" height="12" fill="#A97BFF"/></g>
+<g clip-path="url(#bar)"><rect x="28" y="64" width="424" height="12" fill="#1e293b"/><rect x="28.0" y="64" width="309.8" height="12" fill="#3178c6"/><rect x="337.8" y="64" width="56.0" height="12" fill="#663399"/><rect x="393.8" y="64" width="40.8" height="12" fill="#f1e05a"/><rect x="434.6" y="64" width="11.9" height="12" fill="#3572A5"/><rect x="446.5" y="64" width="3.3" height="12" fill="#e34c26"/><rect x="449.9" y="64" width="3.0" height="12" fill="#A97BFF"/></g>
 <g class="in" style="animation-delay:0s">
   <circle cx="34" cy="113" r="6" fill="#3178c6"/>
   <text x="50" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">TypeScript</text>
-  <text x="50" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8">73.0%</text>
+  <text x="50" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8">73.1%</text>
 </g>
 <g class="in" style="animation-delay:0.08s">
   <circle cx="254" cy="113" r="6" fill="#663399"/>
@@ -21,7 +21,7 @@
 <g class="in" style="animation-delay:0.16s">
   <circle cx="34" cy="171" r="6" fill="#f1e05a"/>
   <text x="50" y="176" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">JavaScript</text>
-  <text x="50" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8">9.7%</text>
+  <text x="50" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8">9.6%</text>
 </g>
 <g class="in" style="animation-delay:0.24s">
   <circle cx="254" cy="171" r="6" fill="#3572A5"/>
